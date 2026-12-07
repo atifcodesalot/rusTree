@@ -4,7 +4,13 @@ RusTree is a clone of the builtin `tree` command in Windows, written in Rust. Th
 
 # How to use?
 
-just clone the repo and run via:
+just clone the repo:
+```
+git clone https://github.com/atifcodesalot/rusTree
+cd rusTree
+```
+
+and run via:
 
 ```
 cargo run --release [path]
