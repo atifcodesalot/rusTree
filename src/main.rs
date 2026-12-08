@@ -82,7 +82,7 @@ fn main() {
             let stat = print_nodes(
                 &root_dir.to_path_buf(), &String::from(""), true);
             match stat {
-                Err(e) => print!("Error: {}", e),
+                Err(e) => println!("Error: {}", e),
                 Ok(_) => {}
             }
         }
