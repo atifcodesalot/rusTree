@@ -1,6 +1,5 @@
 
 use std::fs::DirEntry;
-use std::print;
 use std::println;
 
 use std::env;
